@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Element Example</title>
+<style>
+
+/* 1. ::before */
+h1::before {
+  content: "★ ";
+  color: red;
+}
+
+/* 2. ::after */
+h1::after {
+  content: " ★";
+  color: red;
+}
+
+/* 3. ::first-letter */
+p::first-letter {
+  font-size: 30px;
+  font-weight: bold;
+  color: blue;
+}
+
+/* 4. ::first-line */
+p::first-line {
+  background-color: pink;
+}
+
+/* 5. ::selection */
+::selection {
+  background: yellow;
+  color: black;
+}
+
+</style>
+</head>
+<body>
+
+<h1>Pseudo Element Selectors</h1>
+
+<p>Pseudo-elements allow you to style specific parts of an element Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, exercitationem. Asperiores ab repudiandae eveniet. Quisquam delectus, iste laboriosam quae dignissimos earum dolorem assumenda itaque nostrum exercitationem accusamus, fuga blanditiis. Reiciendis!</p>
+
+</body>
+</html>

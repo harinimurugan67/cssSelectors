@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 1.USER ACTION PSEUDO-CLASS*/
+        h1:hover/* :hover=Applies when mouse pointer is over the element */
+        {
+            color: darkblue;
+        }
+        h1:active/* :active=Applies when the element is being clicked */
+        {
+            color: orangered;
+        }
+        input:focus/* :focus = Applies when the input box is selected / cursor inside */
+        {
+            border: 10px solid royalblue;
+        }
+         /* 2.LINK PSEUDO CLASS  */
+         a:link  /* :link = Applies to links that are not yet clicked */
+        {                  
+            color: green;
+        }
+        a:visited /* :visited = Applies to links that have already been clicked */
+        {               
+            color: purple;
+        }
+         /* 3.STRUCTURAL PSEUDO CLASSES */
+        div p:first-child/* :first-child = Selects the first element inside the parent */
+        { 
+            color: red;
+        }
+        div p:last-child/* :last-child = Selects the last element inside the parent */
+        { 
+            color: blue;
+        }
+        ul li:nth-child(2)/* :nth-child(2) = Selects the 2nd element inside the parent */
+        { 
+            background: yellow;
+        }
+        section p:first-of-type/* :first-of-type = Selects the first paragraph among all <p> in the parent */
+        { 
+            font-weight: bold;
+        }
+        section p:last-of-type/* :last-of-type = Selects the last paragraph among all <p> in the parent */
+        { 
+            text-decoration: underline;
+        }
+        .single div:only-child/* :only-child = Applies when the parent has only ONE child element */
+        { 
+            border: 2px solid green;
+        }
+        .single p:only-of-type/* :only-of-type = Applies when only ONE p tag exists in that parent */
+        { 
+            color: brown;
+        }
+        span:empty/* :empty =Applies to elements that have NO content */
+        { 
+            background: orange;
+            width: 40px;
+            height: 20px;
+            display: inline-block;
+        }
+        
+        /* 4. FORM STATE PSEUDO CLASS */
+        input:checked /* :checked = The checkbox/radio that is selected */
+        { 
+          outline: 2px solid red;
+        }
+        input:disabled/* :disabled = Input box not allowed to edit */
+        { 
+          background: #ccc;
+        }
+        input:enabled/* :enabled = Input box allowed to edit */
+        { 
+          border: 1px solid green;
+        }
+        input:required /* :required =Input must be filled */
+        { 
+          border-left: 4px solid blue;
+        }
+        input:optional /* :optional = Input is not required */
+        { 
+          border-left: 4px solid orange;
+        }
+        input:valid/* :valid = Input accepted (Correct format) */
+        { 
+          border: 2px solid green;
+        }
+        input:invalid /* :invalid = Input rejected (Wrong format) */
+        { 
+          border: 2px solid red;
+        }
+        input:in-range /* :in-range = Number input value is inside min & max range */
+        { 
+          background: lightgreen;
+        }
+        input:out-of-range /* :out-of-range = Number input value is outside min & max */
+        { 
+          background: pink;
+        }
+</style>
+</head>
+<body>
+        <!--  1.USER ACTION PSEUDO CLASS  -->
+    <h1>User Action Pseudo class</h1>
+    <input type="text" placeholder="enter name">
+    <br><br>
+        <!-- 2.LINK  PSEUDO CLASS -->
+         <a href="#file">Click the link </a><br><br>
+         <!-- 3.STRUCTURAL  PSEUDO CLASS -->
+    <div>
+      <p>STRUCTURAL  PSEUDO CLASS </p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus ut harum veniam, eligendi in voluptates facere quo, perferendis laborum doloribus amet nisi odit dolor cumque molestias deleniti quia cupiditate veritatis?</p>
+      <p>back to the paragraph</p>
+    </div><br>
+    <ul>
+      <li>Rose</li>
+      <li>Lily ( 2nd child Highlighted)</li>
+      <li>Jasmine</li>
+    </ul>
+    <section>
+      <p>This is a paragraph</p>
+      <p>Another paragraph</p>
+      <p>Conclusion paragraph</p>
+    </section>
+
+    <div class="single">
+      <div>This whole box is ONLY CHILD of parent div</div>
+    </div>
+
+    <div class="single">
+      <p>This is ONLY-OF-TYPE paragraph</p>
+    </div>
+
+    <span></span>  This is EMPTY, so colored orange
+    <br><br><hr><br>
+    <!-- 4.FORM/STATE  PSEUDO CLASS -->
+    <form action="pseudo class.html" method="get">
+
+    <label><input type="checkbox" checked> This checkbox is CHECKED</label><br><br>
+
+    <input type="text" value="I am ENABLED"><br><br>
+
+    <input type="text" value="I am DISABLED" disabled><br><br>
+
+    <input type="email" placeholder="Enter Email (Required)" required><br><br>
+
+    <input type="text" placeholder="This is optional"><br><br>
+
+    <input type="number" min="1" max="10" value="5" placeholder="Enter 1 to 10">
+    <br><br>
+    </form>
+</body>
+</html>
